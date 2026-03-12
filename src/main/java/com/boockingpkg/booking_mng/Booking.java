@@ -6,18 +6,18 @@ public class Booking {
     private String nomClient;
     private String numTelephone;
     private String email;
-    private int numChanmbre;
+    private int numChambre;
     private String description;
     private LocalDate dateDeReservation;
 
     public Booking() {
     }
 
-    public Booking(String nomClient, String numTelephone, String email, int numChanmbre, String description, LocalDate dateDeReservation) {
+    public Booking(String nomClient, String numTelephone, String email, int numChambre, String description, LocalDate dateDeReservation) {
         this.nomClient = nomClient;
         this.numTelephone = numTelephone;
         this.email = email;
-        this.numChanmbre = numChanmbre;
+        this.numChambre = numChambre;
         this.description = description;
         this.dateDeReservation = dateDeReservation;
     }
@@ -46,12 +46,12 @@ public class Booking {
         this.email = email;
     }
 
-    public int getNumChanmbre() {
-        return numChanmbre;
+    public int getNumChambre() {
+        return numChambre;
     }
 
-    public void setNumChanmbre(int numChanmbre) {
-        this.numChanmbre = numChanmbre;
+    public void setNumChambre(int numChambre) {
+        this.numChambre = numChambre;
     }
 
     public String getDescription() {

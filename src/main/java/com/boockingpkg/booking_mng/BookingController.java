@@ -1,10 +1,9 @@
 package com.boockingpkg.booking_mng;
 
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
+
 
 @RestController
 @RequestMapping("/booking")
@@ -19,5 +18,10 @@ public class BookingController {
     @GetMapping
     public List<Booking> getAllBookings() {
         return bookingService.getAllBookings();
+    }
+
+    @PostMapping
+    public List<Booking> createBooking(@RequestBody Booking booking) {
+        return bookingService.createBookings(booking);
     }
 }
